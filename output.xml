@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.11.9 on win32)" generated="2025-09-27T23:31:07.659846" rpa="false" schemaversion="5">
+<suite id="s1" name="Teste1" source="C:\Users\Convidado!\OneDrive\DESAFIONEUROTECH\Teste1.robot">
+<test id="s1-t1" name="Fluxo Completo De Compra" line="18">
+<kw name="Abrir Navegador E Acessar Kabum">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-27T23:31:07.873363" level="INFO">Opening browser 'chrome' to base url 'https://www.kabum.com.br'.</msg>
+<arg>${KABUM_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-27T23:31:07.873363" elapsed="7.645099"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-27T23:31:15.519463" elapsed="0.305326"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>${TIMEOUT}</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2025-09-27T23:31:15.826775" elapsed="0.010002"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>css:input[name="query"]</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-09-27T23:31:15.837781" elapsed="0.052009"/>
+</kw>
+<status status="PASS" start="2025-09-27T23:31:07.872317" elapsed="8.017473"/>
+</kw>
+<kw name="Pesquisar Produto">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-27T23:31:15.892790" level="INFO">Typing text 'notebook' into text field 'css:input[name="query"]'.</msg>
+<arg>css:input[name="query"]</arg>
+<arg>${termo}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-27T23:31:15.891788" elapsed="0.238090"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2025-09-27T23:31:16.132878" level="INFO">Sending key(s) ('RETURN',) to css:input[name="query"] element.</msg>
+<msg time="2025-09-27T23:31:16.742526" level="INFO">Pressing special key RETURN to element.</msg>
+<msg time="2025-09-27T23:31:16.742526" level="INFO">Releasing special key RETURN.</msg>
+<arg>css:input[name="query"]</arg>
+<arg>RETURN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2025-09-27T23:31:16.130877" elapsed="0.654003"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LINK_PRODUTO_XPATH}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-27T23:31:16.785879" elapsed="0.058153"/>
+</kw>
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-27T23:31:16.844032" level="INFO">Clicking element 'xpath=//button[contains(@class, 'area-modal-fechar') or contains(@class, 'close-button')]'.</msg>
+<msg time="2025-09-27T23:31:17.123322" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-29.png"&gt;&lt;img src="selenium-screenshot-29.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-27T23:31:17.124320" level="FAIL">Element with locator 'xpath=//button[contains(@class, 'area-modal-fechar') or contains(@class, 'close-button')]' not found.</msg>
+<arg>xpath=//button[contains(@class, 'area-modal-fechar') or contains(@class, 'close-button')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2025-09-27T23:31:16.844032" elapsed="0.291700">Element with locator 'xpath=//button[contains(@class, 'area-modal-fechar') or contains(@class, 'close-button')]' not found.</status>
+</kw>
+<arg>Click Element</arg>
+<arg>xpath=//button[contains(@class, 'area-modal-fechar') or contains(@class, 'close-button')]</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2025-09-27T23:31:16.844032" elapsed="0.293769"/>
+</kw>
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-27T23:31:17.139802" level="INFO">Clicking element 'xpath=//button[contains(text(), 'Aceitar e Fechar')]'.</msg>
+<msg time="2025-09-27T23:31:17.374509" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-30.png"&gt;&lt;img src="selenium-screenshot-30.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-27T23:31:17.374509" level="FAIL">Element with locator 'xpath=//button[contains(text(), 'Aceitar e Fechar')]' not found.</msg>
+<arg>xpath=//button[contains(text(), 'Aceitar e Fechar')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2025-09-27T23:31:17.138814" elapsed="0.235695">Element with locator 'xpath=//button[contains(text(), 'Aceitar e Fechar')]' not found.</status>
+</kw>
+<arg>Click Element</arg>
+<arg>xpath=//button[contains(text(), 'Aceitar e Fechar')]</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2025-09-27T23:31:17.137801" elapsed="0.236708"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-27T23:31:18.375925" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-27T23:31:17.375519" elapsed="1.000406"/>
+</kw>
+<arg>${SEARCH_TERM}</arg>
+<status status="PASS" start="2025-09-27T23:31:15.890792" elapsed="2.485133"/>
+</kw>
+<kw name="Selecionar Primeiro Produto">
+<msg time="2025-09-27T23:31:18.379979" level="FAIL">No keyword with name 'Selecionar Primeiro Produto' found.</msg>
+<status status="FAIL" start="2025-09-27T23:31:18.379979" elapsed="0.000000">No keyword with name 'Selecionar Primeiro Produto' found.</status>
+</kw>
+<kw name="Inserir CEP E Validar Frete">
+<status status="NOT RUN" start="2025-09-27T23:31:18.381070" elapsed="0.000000"/>
+</kw>
+<kw name="Adicionar Ao Carrinho">
+<status status="NOT RUN" start="2025-09-27T23:31:18.381933" elapsed="0.000000"/>
+</kw>
+<kw name="Validar Produto No Carrinho">
+<status status="NOT RUN" start="2025-09-27T23:31:18.381933" elapsed="0.000000"/>
+</kw>
+<kw name="Fechar Navegador">
+<status status="NOT RUN" start="2025-09-27T23:31:18.381933" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2025-09-27T23:31:07.871366" elapsed="10.511593">No keyword with name 'Selecionar Primeiro Produto' found.</status>
+</test>
+<doc>Teste automatizado no site da Kabum</doc>
+<status status="FAIL" start="2025-09-27T23:31:07.660844" elapsed="10.723090"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Teste1" id="s1" pass="0" fail="1" skip="0">Teste1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
